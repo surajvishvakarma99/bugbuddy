@@ -1,0 +1,9 @@
+{
+  "name": "ladybug-ext",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/inject.js src/content.js --bundle --outdir=dist --format=iife --minify"
+  },
+  "dependencies": { "three": "0.160.0" },
+  "devDependencies": { "esbuild": "^0.24.0" }
+}

@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Bug Buddy",
+  "version": "1.0.0",
+  "description": "Jab page pe JS error aaye, ek bug screen pe aa jaata hai.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["dist/inject.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["dist/content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
